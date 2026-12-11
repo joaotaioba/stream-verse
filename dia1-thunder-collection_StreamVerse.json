@@ -1,0 +1,91 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "StreamVerse",
+    "collectionId": "995e3494-53d0-406c-9598-d3b49878d0ed",
+    "dateExported": "2026-12-09T14:04:03.817Z",
+    "version": "1.4",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "af0e7b07-52e8-49fd-a5dc-639becacdea0",
+            "colId": "995e3494-53d0-406c-9598-d3b49878d0ed",
+            "containerId": "",
+            "name": "Listar conteúdos",
+            "url": "localhost:8080/conteudos",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-09T01:31:27.941Z",
+            "modified": "2026-12-09T01:31:27.941Z",
+            "headers": []
+        },
+        {
+            "_id": "9115a3be-f4c9-417c-997a-c1c4e293072d",
+            "colId": "995e3494-53d0-406c-9598-d3b49878d0ed",
+            "containerId": "",
+            "name": "Buscar por Id",
+            "url": "localhost:8080/conteudos/105",
+            "method": "GET",
+            "sortNum": 30000,
+            "created": "2026-12-09T01:32:17.245Z",
+            "modified": "2026-12-09T01:32:17.246Z",
+            "headers": []
+        },
+        {
+            "_id": "69ad8d5c-46c8-43c1-83ea-e04b3848f974",
+            "colId": "995e3494-53d0-406c-9598-d3b49878d0ed",
+            "containerId": "",
+            "name": "Cadastrar conteúdo",
+            "url": "localhost:8080/conteudos",
+            "method": "POST",
+            "sortNum": 40000,
+            "created": "2026-12-09T01:32:48.943Z",
+            "modified": "2026-12-09T01:32:48.943Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "    \"id\": 1,",
+                    "    \"titulo\": \"Vingadores\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "6b110d6f-6716-493f-842c-4f0366352fd9",
+            "colId": "995e3494-53d0-406c-9598-d3b49878d0ed",
+            "containerId": "",
+            "name": "Atualizar conteúdo",
+            "url": "localhost:8080/conteudos/50",
+            "method": "PUT",
+            "sortNum": 50000,
+            "created": "2026-12-09T01:37:05.456Z",
+            "modified": "2026-12-09T01:37:05.456Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"id\": 1,",
+                    "  \"titulo\": \"Vingadores - A origem\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "7bac2b9d-5708-4152-b03e-985a8933e25f",
+            "colId": "995e3494-53d0-406c-9598-d3b49878d0ed",
+            "containerId": "",
+            "name": "Delete conteúdo",
+            "url": "localhost:8080/conteudos/1",
+            "method": "DELETE",
+            "sortNum": 60000,
+            "created": "2026-12-09T01:57:14.543Z",
+            "modified": "2026-12-09T01:57:14.543Z",
+            "headers": []
+        }
+    ],
+    "ref": "e5_kNwWevqcFrVTjn3t-HfXW4xYY_j5mbH_wKmhgqycqvH82SdCB6iONp9dqixxatgPjtGb8XmUwiT45fOb8ng"
+}

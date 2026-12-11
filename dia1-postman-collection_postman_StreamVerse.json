@@ -1,0 +1,111 @@
+{
+    "info": {
+        "_postman_id": "1210a42c-bfa7-4bdb-8e21-b9777f6f8324",
+        "name": "StreamVerse",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+        "description": ""
+    },
+    "item": [
+        {
+            "name": "Listar conteúdos",
+            "request": {
+                "method": "GET",
+                "url": {
+                    "raw": "localhost:8080/conteudos",
+                    "path": [
+                        "conteudos"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8080"
+                }
+            }
+        },
+        {
+            "name": "Buscar por Id",
+            "request": {
+                "method": "GET",
+                "url": {
+                    "raw": "localhost:8080/conteudos/105",
+                    "path": [
+                        "conteudos",
+                        "105"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8080"
+                }
+            }
+        },
+        {
+            "name": "Cadastrar conteúdo",
+            "request": {
+                "method": "POST",
+                "url": {
+                    "raw": "localhost:8080/conteudos",
+                    "path": [
+                        "conteudos"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8080"
+                },
+                "body": {
+                    "mode": "raw",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    },
+                    "raw": "{\n    \"id\": 1,\n    \"titulo\": \"Vingadores\"\n}"
+                }
+            }
+        },
+        {
+            "name": "Atualizar conteúdo",
+            "request": {
+                "method": "PUT",
+                "url": {
+                    "raw": "localhost:8080/conteudos/50",
+                    "path": [
+                        "conteudos",
+                        "50"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8080"
+                },
+                "body": {
+                    "mode": "raw",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    },
+                    "raw": "{\n  \"id\": 1,\n  \"titulo\": \"Vingadores - A origem\"\n}"
+                }
+            }
+        },
+        {
+            "name": "Delete conteúdo",
+            "request": {
+                "method": "DELETE",
+                "url": {
+                    "raw": "localhost:8080/conteudos/1",
+                    "path": [
+                        "conteudos",
+                        "1"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8080"
+                }
+            }
+        }
+    ]
+}

@@ -1,0 +1,99 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "StreamVerse",
+    "collectionId": "995e3494-53d0-406c-9598-d3b49878d0ed",
+    "dateExported": "2026-12-10T02:21:35.878Z",
+    "version": "1.4",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "af0e7b07-52e8-49fd-a5dc-639becacdea0",
+            "colId": "995e3494-53d0-406c-9598-d3b49878d0ed",
+            "containerId": "",
+            "name": "Listar conteúdos",
+            "url": "localhost:8080/conteudos",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2026-12-09T01:31:27.941Z",
+            "modified": "2026-12-09T01:31:27.941Z",
+            "headers": []
+        },
+        {
+            "_id": "9115a3be-f4c9-417c-997a-c1c4e293072d",
+            "colId": "995e3494-53d0-406c-9598-d3b49878d0ed",
+            "containerId": "",
+            "name": "Buscar por Id",
+            "url": "localhost:8080/conteudos/99",
+            "method": "GET",
+            "sortNum": 30000,
+            "created": "2026-12-09T01:32:17.245Z",
+            "modified": "2026-12-09T01:32:17.246Z",
+            "headers": []
+        },
+        {
+            "_id": "69ad8d5c-46c8-43c1-83ea-e04b3848f974",
+            "colId": "995e3494-53d0-406c-9598-d3b49878d0ed",
+            "containerId": "",
+            "name": "Cadastrar conteúdo",
+            "url": "localhost:8080/conteudos",
+            "method": "POST",
+            "sortNum": 40000,
+            "created": "2026-12-09T01:32:48.943Z",
+            "modified": "2026-12-09T01:32:48.943Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"titulo\": \"Bob Esponja 3\",",
+                    "  \"descricao\": \"Um iniciante constrói a sua primeira API.\",",
+                    "  \"tipo\": \"FILME\",",
+                    "  \"genero\": \"Aventura\",",
+                    "  \"urlCapa\": \"https://picsum.photos/300/450\",",
+                    "  \"urlBanner\": \"https://picsum.photos/1200/500\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "6b110d6f-6716-493f-842c-4f0366352fd9",
+            "colId": "995e3494-53d0-406c-9598-d3b49878d0ed",
+            "containerId": "",
+            "name": "Atualizar conteúdo",
+            "url": "localhost:8080/conteudos/3",
+            "method": "PUT",
+            "sortNum": 50000,
+            "created": "2026-12-09T01:37:05.456Z",
+            "modified": "2026-12-09T01:37:05.456Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "  \"titulo\": \"A Múmia 5\",",
+                    "  \"descricao\": \"Mumia braba\",",
+                    "  \"tipo\": \"FILME\",",
+                    "  \"genero\": \"Aventura\",",
+                    "  \"urlCapa\": \"https://picsum.photos/300/450\",",
+                    "  \"urlBanner\": \"https://picsum.photos/1200/500\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "7bac2b9d-5708-4152-b03e-985a8933e25f",
+            "colId": "995e3494-53d0-406c-9598-d3b49878d0ed",
+            "containerId": "",
+            "name": "Delete conteúdo",
+            "url": "localhost:8080/conteudos/5",
+            "method": "DELETE",
+            "sortNum": 60000,
+            "created": "2026-12-09T01:57:14.543Z",
+            "modified": "2026-12-09T01:57:14.543Z",
+            "headers": []
+        }
+    ],
+    "ref": "e5_kNwWevqcFrVTjn3t-HZdnft4J2CuQ9e16VHNr5ClBQYXPHbixSxl5Lu4GgX6AF2Cgv30EH5gPDuI-wqVQ9w"
+}

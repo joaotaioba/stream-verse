@@ -1,0 +1,111 @@
+{
+    "info": {
+        "_postman_id": "86b9244f-5e41-40ec-b513-dc3815e1477b",
+        "name": "StreamVerse",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+        "description": ""
+    },
+    "item": [
+        {
+            "name": "Listar conteúdos",
+            "request": {
+                "method": "GET",
+                "url": {
+                    "raw": "localhost:8080/conteudos",
+                    "path": [
+                        "conteudos"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8080"
+                }
+            }
+        },
+        {
+            "name": "Buscar por Id",
+            "request": {
+                "method": "GET",
+                "url": {
+                    "raw": "localhost:8080/conteudos/99",
+                    "path": [
+                        "conteudos",
+                        "99"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8080"
+                }
+            }
+        },
+        {
+            "name": "Cadastrar conteúdo",
+            "request": {
+                "method": "POST",
+                "url": {
+                    "raw": "localhost:8080/conteudos",
+                    "path": [
+                        "conteudos"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8080"
+                },
+                "body": {
+                    "mode": "raw",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    },
+                    "raw": "{\n  \"titulo\": \"Bob Esponja 3\",\n  \"descricao\": \"Um iniciante constrói a sua primeira API.\",\n  \"tipo\": \"FILME\",\n  \"genero\": \"Aventura\",\n  \"urlCapa\": \"https://picsum.photos/300/450\",\n  \"urlBanner\": \"https://picsum.photos/1200/500\"\n}"
+                }
+            }
+        },
+        {
+            "name": "Atualizar conteúdo",
+            "request": {
+                "method": "PUT",
+                "url": {
+                    "raw": "localhost:8080/conteudos/3",
+                    "path": [
+                        "conteudos",
+                        "3"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8080"
+                },
+                "body": {
+                    "mode": "raw",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    },
+                    "raw": "{\n  \"titulo\": \"A Múmia 5\",\n  \"descricao\": \"Mumia braba\",\n  \"tipo\": \"FILME\",\n  \"genero\": \"Aventura\",\n  \"urlCapa\": \"https://picsum.photos/300/450\",\n  \"urlBanner\": \"https://picsum.photos/1200/500\"\n}"
+                }
+            }
+        },
+        {
+            "name": "Delete conteúdo",
+            "request": {
+                "method": "DELETE",
+                "url": {
+                    "raw": "localhost:8080/conteudos/5",
+                    "path": [
+                        "conteudos",
+                        "5"
+                    ],
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "8080"
+                }
+            }
+        }
+    ]
+}
